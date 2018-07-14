@@ -13,7 +13,9 @@ Welcome to the library-for-spring wiki!
 * 図書検索
 
 ### システムで使用される技術
-* 貸出
-* 返却
-* 利用者登録・削除
-* 図書登録・削除
+* No-xml Spring MVC web application
+* Thymeleaf, Bootstrap
+* JPA (Hibernate/HSQLDB/Spring Data JPA)
+* JUnit/Mockito
+* Spring Security
+* MongoDB (Spring Data Mongo)
